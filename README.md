@@ -36,7 +36,13 @@ Configuration details and reproducibility instructions follow the [REPRODUCIBILI
 
 ## Citation
 
-Citation information will be updated upon publication.
+The associated manuscript is currently under review at *Transportation Research Part B: Methodological*. Formal citation information will be provided upon publication.
+
+In the meantime, please reference this repository when using the SPAC implementation:
+
+https://github.com/zhangjiahao2024/SPAC
+
+## License
 
 ## License
 
