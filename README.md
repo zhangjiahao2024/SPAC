@@ -42,7 +42,6 @@ In the meantime, please reference this repository when using the SPAC implementa
 
 https://github.com/zhangjiahao2024/SPAC
 
-## License
 
 ## License
 
