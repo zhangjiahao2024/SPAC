@@ -66,4 +66,3 @@ If you use these data, please cite the original ARED sources:
 
 - Wu, F., et al., 2018. The Arizona Ring Experiments Dataset (ARED). Dataset, Vanderbilt University Institutional Repository. https://hdl.handle.net/1803/9358
 - Wu, F., et al., 2019. Tracking vehicle trajectories and fuel rates in phantom traffic jams: Methodology and data. *Transportation Research Part C: Emerging Technologies* 99, 82–109. https://doi.org/10.1016/j.trc.2018.12.012
-- Stern, R.E., et al., 2018. Dissipation of stop-and-go waves via control of autonomous vehicles: Field experiments. *Transportation Research Part C: Emerging Technologies* 89, 205–221. https://doi.org/10.1016/j.trc.2018.02.005
