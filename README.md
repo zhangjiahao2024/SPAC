@@ -26,10 +26,6 @@ Fuel consumption model:
 ## Supported Dataset
 Arizona Ring Experimental Dataset (ARED)
 
-## Installation
-
-Installation instructions will be provided with the source code.
-
 ## Usage
 
 Configuration details and reproducibility instructions follow the [REPRODUCIBILITY](REPRODUCIBILITY.md).
