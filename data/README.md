@@ -11,10 +11,10 @@ This folder contains a processed subset of the **Arizona Ring Experiments Datase
 
 ## Operating States
 
-| Operating state | Cases | Trajectories |
-|---|---|---|
-| Stable | [case names] | 10 |
-| Oscillatory | [case names] | 5 |
+| Operating state | Trajectories |
+|---|---|
+| Stable | 10 |
+| Oscillatory |  5 |
 
 ## Structure
 
@@ -42,7 +42,6 @@ This folder contains a processed subset of the **Arizona Ring Experiments Datase
 | `case` | string | Experiment case |
 | `x_lead` | float64 | Leader position |
 | `v_lead` | float64 | Leader speed |
-| `id0` | int64 | Original vehicle ID in ARED |
 
 ## Usage
 
@@ -58,11 +57,10 @@ The subset only checks that the workflow runs. Results obtained from it differ f
 
 The full processed dataset used in the manuscript, with all trajectories, is available from the corresponding author upon reasonable request ([name, email]).
 
-The raw ARED data are publicly available from the [Vanderbilt University Institutional Repository](https://hdl.handle.net/1803/9358).
+The raw ARED data are publicly available from the [Vanderbilt University Institutional Repository](https://vanderbilt.app.box.com/s/1oe1g417wtkzkjgtw5y2c1vdx5gcqm85).
 
 ## Source and Citation
 
 If you use these data, please cite the original ARED sources:
 
-- Wu, F., et al., 2018. The Arizona Ring Experiments Dataset (ARED). Dataset, Vanderbilt University Institutional Repository. https://hdl.handle.net/1803/9358
 - Wu, F., et al., 2019. Tracking vehicle trajectories and fuel rates in phantom traffic jams: Methodology and data. *Transportation Research Part C: Emerging Technologies* 99, 82–109. https://doi.org/10.1016/j.trc.2018.12.012
