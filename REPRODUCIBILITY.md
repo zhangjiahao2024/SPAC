@@ -1,7 +1,7 @@
 
 # Reproducibility
 
-This document provides step-by-step instructions for reproducing the SPAC calibration experiments, analyses, and figures.
+This document provides step-by-step instructions for reproducing the SPAC calibration experiments, and analyses.
 
 ## Directory Structure
 
