@@ -39,7 +39,7 @@ python -u code/prepare_two_stage.py --data data/Cars_ARED.parquet --root .
 or with the subset data:
 
 ```bash
-python -u code/prepare_two_stage.py --data data/Cars_ARED_subset.parquet --split code/fixed_split_subset.json --root runs/subset .
+python -u code/prepare_two_stage.py --data data/Cars_ARED_subset.parquet --split code/fixed_split_subset.json --root .
 ```
 
 ## Step 2. Run Calibration Experiments
