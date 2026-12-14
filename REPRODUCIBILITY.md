@@ -107,5 +107,5 @@ python -u code/check_acceleration_plausibility.py --root . --prep work/prep.pkl
 The workflow generates two main directories:
 
 - `work/`: Preprocessed trajectories, offline elite solutions, and learned priors.
-- `results_spac/`: Calibration results, statistical analyses, tables, and figures.
+- `results_spac/`: Calibration results, statistical analyses and tables.
 
