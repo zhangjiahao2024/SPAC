@@ -80,7 +80,7 @@ python -u code/run_all_spac.py --phase 4 --root . --prep work/prep.pkl
 
 **Expected completion message:** `PHASE 4 COMPLETE`
 
-This phase evaluates 35 configurations, including one reference configuration, 26 single-parameter variations, and eight interaction configurations. Parameter settings are defined in `run_spac.py` under `SENS`.
+This phase evaluates 35 configurations, including one reference configuration, 26 single-parameter variations, and eight interaction configurations.
 
 ## Step 3. Analyze Experimental Results
 
