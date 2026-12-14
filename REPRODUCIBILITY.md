@@ -99,7 +99,6 @@ python -u code/analyze_sec_6_1.py --root . --prep work/prep.pkl
 python -u code/analyze_sec_6_2.py --root . --prep work/prep.pkl
 python -u code/analyze_sec_6_3.py --root . --prep work/prep.pkl
 python -u code/analyze_sec_6_4.py --root . --prep work/prep.pkl
-python -u code/check_acceleration_plausibility.py --root . --prep work/prep.pkl
 ```
 
 ## Outputs
