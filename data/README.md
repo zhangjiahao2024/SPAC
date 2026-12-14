@@ -18,11 +18,6 @@ This folder contains a processed subset of the **Arizona Ring Experiments Datase
 
 ## Structure
 
-- Each row is one vehicle at one time step.
-- A trajectory is identified by (`case`, `id`). `code/prepare_two_stage.py` uses the key `f"{case}_{int(id)}"` and sorts each trajectory by `t`.
-- Each row also holds the leader's position and speed (`x_lead`, `v_lead`). Each trajectory can therefore be simulated on its own, without the leader's trajectory.
-- The subset keeps complete trajectories. Its columns and types match the full processed dataset.
-
 | Column | Type | Description |
 |---|---|---|
 | `t` | float64 | Time |
