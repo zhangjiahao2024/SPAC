@@ -95,7 +95,7 @@ python -u code/analyze_spac.py --phase 3 --root . --prep work/prep.pkl
 Then run the section-specific analyses:
 
 ```bash
-python -u code/analyze_sec_6_1.py --root . --prep work/prep.pkl --rebuild-cache
+python -u code/analyze_sec_6_1.py --root . --prep work/prep.pkl
 python -u code/analyze_sec_6_2.py --root . --prep work/prep.pkl
 python -u code/analyze_sec_6_3.py --root . --prep work/prep.pkl
 python -u code/analyze_sec_6_4.py --root . --prep work/prep.pkl
